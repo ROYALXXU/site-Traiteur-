@@ -1,0 +1,229 @@
+:root {
+  --primary: #e86c20;
+  --secondary: #202226;
+  --background: #ffffff;
+  --tertiary: #be8f63;
+  --shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* ======================================================
+   HERO CONTACT
+====================================================== */
+.contact-hero {
+  position: relative;
+  min-height: 55vh;
+  background: url("/contact.jpg") center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* overlay léger pour lisibilité */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    rgba(32, 34, 38, 0.55),
+    rgba(32, 34, 38, 0.35)
+  );
+}
+
+/* contenu */
+.hero-content {
+  position: relative;
+  color: #fff;
+  z-index: 1;
+  padding: 0 1.2rem;
+  max-width: 800px;
+}
+
+.hero-content h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 3.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.1rem;
+  opacity: 0.95;
+}
+
+/* ======================================================
+   SECTION CONTACT
+====================================================== */
+.contact-section {
+  padding: 5rem 0;
+  background: var(--background);
+}
+
+.contact-section h2 {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+  color: var(--secondary);
+}
+
+.subtitle {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.95rem;
+  color: rgba(32, 34, 38, 0.65);
+  margin-bottom: 2.5rem;
+}
+
+/* ======================================================
+   CONTACT CARD
+====================================================== */
+.contact-card {
+  background: var(--background);
+  border-radius: 24px;
+  padding: 2.6rem 2.2rem;
+  box-shadow: var(--shadow);
+}
+
+.contact-card p {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.95rem;
+  color: rgba(32, 34, 38, 0.8);
+  margin-bottom: 2rem;
+}
+
+/* ======================================================
+   ACTIONS
+====================================================== */
+.contact-actions {
+  display: flex;
+  gap: 1.2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ======================================================
+   BOUTONS
+====================================================== */
+.btn-reserver,
+.btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.65rem 1.7rem;
+  border-radius: 30px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+/* Réserver un appel */
+.btn-reserver {
+  background: var(--primary);
+  color: var(--background);
+  border: 2px solid #be8f63;
+}
+
+.btn-reserver:hover {
+  background: #d96018;
+  transform: translateY(-2px);
+}
+
+/* WhatsApp */
+.btn-whatsapp {
+  background: transparent;
+  color: #25d366;
+  border: 1.5px solid #25d366;
+}
+
+.btn-whatsapp:hover {
+  background: #25d366;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* ======================================================
+   INFOS
+====================================================== */
+.contact-infos {
+  padding: 3.5rem 0;
+  background: #fafafa;
+}
+
+.contact-infos h5 {
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+  color: var(--secondary);
+}
+
+.contact-infos p {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.9rem;
+  color: rgba(32, 34, 38, 0.8);
+}
+
+.contact-infos i {
+  margin-right: 0.5rem;
+  color: var(--primary);
+}
+
+/* ======================================================
+   RESPONSIVE – TABLETTE
+====================================================== */
+@media (max-width: 991px) {
+  .hero-content h1 {
+    font-size: 2.8rem;
+  }
+
+  .contact-section {
+    padding: 4rem 0;
+  }
+}
+
+/* ======================================================
+   RESPONSIVE – MOBILE
+====================================================== */
+@media (max-width: 768px) {
+  .contact-hero {
+    min-height: 42vh;
+    background-position: center top;
+  }
+
+  .hero-content {
+    margin-top: 80px;
+  }
+
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  .contact-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .contact-actions {
+    flex-direction: column;
+  }
+
+  .btn-reserver,
+  .btn-whatsapp {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ======================================================
+   PETITS TÉLÉPHONES
+====================================================== */
+@media (max-width: 480px) {
+  .hero-content h1 {
+    font-size: 1.9rem;
+  }
+
+  .contact-infos {
+    padding: 3rem 0;
+  }
+}

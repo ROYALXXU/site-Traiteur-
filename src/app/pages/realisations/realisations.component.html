@@ -1,0 +1,40 @@
+<section class="realisations-mosaic" style="margin-top: 70px">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- MOSAÏQUE IMAGES -->
+      <div class="col-lg-7">
+        <div class="mosaic-wrapper">
+
+          <div
+            class="mosaic-item"
+            *ngFor="let item of realisations"
+          >
+            <img [src]="item.image" [alt]="item.title" />
+          </div>
+
+        </div>
+      </div>
+
+      <!-- TEXTE -->
+      <div class="col-lg-5">
+        <div class="realisations-text">
+          <h2>Nos Réalisations</h2>
+
+          <p>
+            Chaque événement est une création unique.
+            Nous concevons des expériences culinaires élégantes,
+            pensées pour sublimer vos moments les plus importants.
+          </p>
+
+           <a href="tel:+237683152002" class="btn btn-contact">
+            <i class="fa-solid fa-phone"></i>
+            Contactez-Nous
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

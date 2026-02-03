@@ -1,0 +1,93 @@
+/* ===== FOOTER ===== */
+.footer {
+  background-color: #202226;;
+  color: var(--background);
+  padding: 4rem 0 2rem;
+  text-align: center;
+}
+
+/* BRAND */
+.footer-brand {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  color: #d1d1d1;
+}
+
+.brand-accent {
+  color: #ea7e1c;;
+}
+
+/* TEXTES */
+.footer-text {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.9rem;
+  color: #d1d1d1;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+/* TITRES */
+.footer-title {
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color:#be8f63; ;
+}
+
+/* LIENS */
+.footer-links li {
+  margin-bottom: 0.6rem;
+  color:#d1d1d1 ;
+}
+
+.footer-links a {
+  font-family: "Poppins", sans-serif;
+  color: var(--background);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: var(--primary);
+}
+
+/* CONTACT */
+.footer p {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.9rem;
+  color: #d1d1d1;
+}
+
+.footer i {
+  color: var(--primary);
+  margin-right: 8px;
+}
+
+/* ===== COPYRIGHT ===== */
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+}
+
+.footer-bottom p {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.85rem;
+  color: #bbb;
+}
+
+.footer-bottom span {
+  color: var(--primary);
+  font-weight: 500;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .footer {
+    padding: 3rem 1rem 2rem;
+  }
+
+  .footer-text {
+    font-size: 0.85rem;
+  }
+}

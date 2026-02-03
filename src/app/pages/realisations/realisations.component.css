@@ -1,0 +1,140 @@
+/* =========================
+   SECTION RÉALISATIONS
+========================= */
+.realisations-mosaic {
+  padding: 100px 0;
+  background: var(--background);
+}
+
+/* =========================
+   TEXTE
+========================= */
+.realisations-text h2 {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: var(--secondary);
+}
+
+.realisations-text p {
+  font-family: "Poppins", sans-serif;
+  color: rgba(32, 34, 38, 0.75);
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+/* =========================
+   BOUTON CONTACT
+========================= */
+.btn-contact { display: inline-flex; align-items: center; gap: 0.6rem; padding: 0.6rem 1.6rem; border-radius: 30px; font-family: "Poppins", sans-serif; font-weight: 500; text-decoration: none; transition: all 0.3s ease; } .btn-contact { background: var(--primary); color: #be8f63; border: 1.5px solid #be8f63; }
+
+/* Hover élégant */
+.btn-contact:hover {
+  background: transparent;
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+/* =========================
+   MOSAÏQUE
+========================= */
+.mosaic-wrapper {
+  height: 420px;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  padding-right: 12px;
+}
+
+/* Scroll discret */
+.mosaic-wrapper::-webkit-scrollbar {
+  width: 6px;
+}
+
+.mosaic-wrapper::-webkit-scrollbar-thumb {
+  background: var(--tertiary);
+  border-radius: 10px;
+}
+
+/* =========================
+   CARTES IMAGES
+========================= */
+.mosaic-item {
+  border-radius: 22px;
+  overflow: hidden;
+  background: var(--background);
+  box-shadow:
+    0 14px 30px rgba(32, 34, 38, 0.16),
+    0 4px 10px rgba(32, 34, 38, 0.08);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* Effet flottant */
+.mosaic-item:hover {
+  transform: translateY(-10px);
+  box-shadow:
+    0 30px 55px rgba(32, 34, 38, 0.28);
+}
+
+/* Images */
+.mosaic-item img {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* =========================
+   HAUTEURS & DÉCALAGES
+========================= */
+.mosaic-item:nth-child(1) img { height: 260px; }
+.mosaic-item:nth-child(2) img { height: 180px; margin-top: 30px; }
+.mosaic-item:nth-child(3) img { height: 220px; }
+.mosaic-item:nth-child(4) img { height: 300px; margin-top: -20px; }
+.mosaic-item:nth-child(5) img { height: 200px; }
+.mosaic-item:nth-child(6) img { height: 260px; margin-top: 25px; }
+.mosaic-item:nth-child(7) img { height: 180px; }
+.mosaic-item:nth-child(8) img { height: 240px; margin-top: -15px; }
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 991px) {
+
+  /* MOSAÏQUE → CARROUSEL MOBILE */
+  .mosaic-wrapper {
+    height: auto;
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 10px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Masquer scrollbar (optionnel) */
+  .mosaic-wrapper::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* CARTES */
+  .mosaic-item {
+    flex: 0 0 70%; /* ≈ 3 visibles selon largeur écran */
+    scroll-snap-align: start;
+    border-radius: 22px;
+  }
+
+  /* Images uniformes en mobile */
+  .mosaic-item img {
+    height: 220px !important;
+    margin-top: 0 !important;
+  }
+
+  /* TEXTE */
+  .realisations-text {
+    margin-top: 40px;
+    text-align: center;
+  }
+}
+

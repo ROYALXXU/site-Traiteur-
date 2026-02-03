@@ -1,0 +1,123 @@
+/* ===== COULEURS ===== */
+:root {
+  --primary: #e86c20;
+  --secondary: #202226;
+  --background: #ffffff;
+  --tertiary: #be8f63;
+}
+
+/* NAVBAR BASE */
+nav.navbar {
+  background: transparent !important;
+  box-shadow: none;
+}
+
+/* GLASS NAVBAR */
+.glass-navbar {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 50px;
+  padding: 0.6rem 1.6rem;
+  border: 1px solid rgba(190, 143, 99, 0.25);
+  transition: border 0.3s ease;
+}
+
+/* AU SCROLL : BORDURE NOIRE */
+.navbar-scrolled .glass-navbar {
+  border: 1.5px solid var(--secondary);
+}
+
+/* BRAND */
+.navbar-brand {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  color: var(--secondary);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* LINKS */
+.nav-link {
+  position: relative;
+  font-family: "Poppins", sans-serif;
+  margin-left: 1.4rem;
+  font-weight: 400;
+  color: var(--secondary);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/* MENUS BLANCS AU SCROLL */
+.navbar-scrolled .nav-link {
+  color: var(--background);
+}
+
+/* SOULIGNEMENT */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -6px;
+  left: 0;
+  background-color: var(--primary);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--primary);
+}
+
+/* CTA */
+.btn-contact {
+  border-radius: 30px;
+  padding: 0.45rem 1.4rem;
+  margin-left: 1.6rem;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* NORMAL */
+.navbar-transparent .btn-contact {
+  background: transparent;
+  border: 1.5px solid var(--primary);
+  color: var(--primary) !important;
+}
+
+/* AU SCROLL */
+.navbar-scrolled .btn-contact {
+  background: var(--primary);
+  border: 1.5px solid var(--primary);
+  color: var(--background) !important;
+}
+
+.navbar-scrolled .btn-contact:hover {
+  background: #d96018;
+}
+
+/* BURGER */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/* RESPONSIVE */
+@media (max-width: 991px) {
+  .nav-link,
+  .btn-contact {
+    margin-left: 0;
+    margin-top: 12px;
+  }
+}
